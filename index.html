@@ -1,0 +1,1272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>安绿山大操杨玉环_安绿山自然影像_杨玉环山野生活视频</title>
+<meta name="description" content="安绿山大操杨玉环官方网站，深耕山野自然影像与在地生活方式视频，为创作者与企业搭建高清原创内容生态，记录安绿山的四季与人文。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d3a'/%3E%3Cpath d='M14 44 Q26 18 50 22 Q40 34 30 40 Q22 46 14 44Z' fill='%23a8d5a2'/%3E%3Ccircle cx='44' cy='42' r='6' fill='%23f2c96b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green:#2f5d3a;
+  --green-2:#3f7a4c;
+  --green-3:#e6f0e3;
+  --earth:#7a5c3e;
+  --earth-2:#c9a97a;
+  --sand:#f4efe6;
+  --ink:#1f2a22;
+  --muted:#5f6f61;
+  --line:#d8e2d4;
+  --amber:#e0a53c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,34,.08);
+  --sticky-h:108px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fbfaf6 0%,#f4efe6 100%);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.3;font-weight:800}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 吸顶：公告条 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:80}
+.announce{
+  background:linear-gradient(90deg,var(--green) 0%,var(--green-2) 55%,#4e8a58 100%);
+  color:#eef6ec;font-size:14px;
+  padding:9px 0;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.announce .tag{
+  background:#f2c96b;color:#2f3a2b;font-weight:800;
+  border-radius:999px;padding:1px 10px;font-size:12px;letter-spacing:.5px;white-space:nowrap;
+}
+.announce p{margin:0;flex:1;min-width:200px}
+.announce a{color:#fff;border-bottom:1px dashed rgba(255,255,255,.6);white-space:nowrap}
+
+header.site-head{
+  background:rgba(251,250,246,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:.5px;white-space:nowrap}
+.brand .logo{
+  width:38px;height:38px;border-radius:11px;
+  background:radial-gradient(circle at 30% 25%,#8fc79a,#2f5d3a 72%);
+  display:grid;place-items:center;color:#fff;font-size:17px;font-weight:900;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:1.5px}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;color:#33452f;font-weight:600;
+  transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--green-3);color:var(--green);outline:none}
+.head-tools{display:flex;align-items:center;gap:8px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:180px;border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 34px 8px 14px;font-size:14px;transition:.25s;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--green-2);width:210px;box-shadow:0 0 0 4px rgba(63,122,76,.12)}
+.search-box .sbtn{
+  position:absolute;right:5px;border:0;background:var(--green);color:#fff;
+  width:26px;height:26px;border-radius:50%;font-size:13px;display:grid;place-items:center;
+}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;min-width:260px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:10px 12px;font-size:13px;color:var(--muted);display:none;z-index:60;
+}
+.search-hint.show{display:block}
+.search-hint b{color:var(--green)}
+.menu-toggle{display:none;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 11px;font-size:18px;line-height:1;color:var(--green)}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:10px 20px;
+  font-weight:700;font-size:14.5px;border:0;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 18px rgba(47,93,58,.25)}
+.btn-primary:hover{background:#244a2d;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--green);border:1.5px solid var(--green-2)}
+.btn-ghost:hover{background:var(--green-3)}
+.btn-amber{background:var(--amber);color:#3a2a12}
+.btn-amber:hover{background:#d1952e}
+.btn-sm{padding:6px 14px;font-size:13px}
+
+/* ===== 首屏：居中大标题 + 宽幅主视觉 ===== */
+.hero{padding:46px 0 10px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(143,199,154,.22),transparent 70%);
+}
+.hero-inner{position:relative;text-align:center;max-width:920px;margin:0 auto}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:1px;
+  color:var(--green);background:var(--green-3);border:1px solid #cfe3cb;border-radius:999px;padding:5px 16px;margin-bottom:18px;
+}
+h1{font-size:clamp(30px,5vw,52px);letter-spacing:-1px;color:#1d3523}
+h1 .accent{color:var(--green);position:relative}
+h1 .accent::after{
+  content:"";position:absolute;left:0;right:0;bottom:6px;height:9px;background:rgba(224,165,60,.4);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:17px;color:var(--muted);max-width:720px;margin:0 auto 22px}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(31,42,34,.18);
+  border:1px solid rgba(47,93,58,.14);
+}
+.hero-visual img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.hero-visual .caption{
+  position:absolute;left:18px;bottom:18px;right:18px;
+  background:rgba(20,36,24,.55);backdrop-filter:blur(6px);color:#fff;border-radius:12px;
+  padding:10px 16px;font-size:13.5px;text-align:left;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.hero-visual .caption span{opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 0}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;text-align:left;
+  box-shadow:var(--shadow);
+}
+.stat .num{font-size:28px;font-weight:900;color:var(--green);letter-spacing:-.5px}
+.stat .num small{font-size:14px;font-weight:700;margin-left:2px}
+.stat .lbl{font-size:13.5px;color:var(--muted)}
+
+/* ===== 通用 section ===== */
+section.block{padding:54px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sec-head h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.5px;margin:0}
+.sec-head h2 em{font-style:normal;color:var(--green)}
+.sec-head p{margin:6px 0 0;color:var(--muted);font-size:14.5px;max-width:640px}
+.sec-link{font-size:14px;font-weight:700;color:var(--green);white-space:nowrap}
+.sec-link:hover{text-decoration:underline}
+
+/* 焦点大图 + 文字列表（视频区布局：一幅重点大图与文字列表） */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-card{
+  background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.focus-card .cover{position:relative}
+.focus-card .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.badge{
+  position:absolute;top:12px;left:12px;background:var(--amber);color:#3a2a12;font-size:12px;font-weight:800;
+  border-radius:999px;padding:3px 11px;letter-spacing:.5px;
+}
+.badge.dark{background:rgba(20,36,24,.72);color:#fff;left:auto;right:12px}
+.focus-card .body{padding:18px 20px 20px}
+.focus-card h3{font-size:20px;margin-bottom:8px}
+.focus-card .meta{font-size:12.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.focus-card p{font-size:14.5px;color:#3d4a3c;margin-bottom:14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tag-pill{background:var(--green-3);color:#37663f;font-size:12px;border-radius:999px;padding:2px 10px;font-weight:600}
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vitem{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.2s;
+}
+.vitem:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#c4dcc0}
+.vitem h4{font-size:16px;margin:0 0 5px}
+.vitem p{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.vitem .meta{font-size:12px;color:#7d8a7c;display:flex;gap:12px;flex-wrap:wrap}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.act{
+  border:1px solid var(--line);background:#fbfdfa;border-radius:999px;padding:4px 12px;font-size:12.5px;color:#3d4a3c;
+  display:inline-flex;align-items:center;gap:5px;transition:.18s;
+}
+.act:hover{border-color:var(--green-2);color:var(--green);background:var(--green-3)}
+.act.on{background:var(--green);color:#fff;border-color:var(--green)}
+.act .cnt{font-variant-numeric:tabular-nums}
+
+/* 三列卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 14px rgba(31,42,34,.05);transition:.22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card .pad{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:17px}
+.card p{font-size:14px;color:var(--muted);margin-bottom:12px}
+
+/* 专题 */
+.topic-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{border-radius:var(--radius);padding:20px;border:1px solid #d5e5d0;background:linear-gradient(160deg,#ffffff,#f0f7ee)}
+.topic .status{display:inline-block;font-size:11.5px;font-weight:800;color:#37663f;background:#dcefd6;border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.topic .status.done{background:#e8e2d4;color:#6b5636}
+.topic h3{font-size:17px}
+.topic ul{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-direction:column;gap:8px}
+.topic li{font-size:13.5px;padding-left:16px;position:relative;color:#40503f}
+.topic li::before{content:"›";position:absolute;left:0;color:var(--green-2);font-weight:800}
+.topic .cover{margin-top:14px;border-radius:12px;overflow:hidden}
+.topic .cover img{aspect-ratio:16/9;object-fit:cover}
+
+/* 关键词解析 / 品牌深度 */
+.insight{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:var(--shadow)}
+.insight-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:start}
+.insight h2{font-size:clamp(22px,3vw,30px)}
+.insight h3{font-size:17px;color:var(--green);margin-top:22px}
+.insight p{font-size:14.8px;color:#3d4a3c}
+.insight .figure{border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px}
+.insight .figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.insight .figure figcaption{font-size:12.5px;color:var(--muted);padding:8px 12px;background:#fafcf8}
+.mini-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.mini-stat{background:var(--green-3);border-radius:12px;padding:12px 14px}
+.mini-stat b{display:block;font-size:20px;color:var(--green)}
+.mini-stat span{font-size:12.5px;color:var(--muted)}
+
+/* 作者区：双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  display:flex;gap:14px;align-items:flex-start;transition:.2s;
+}
+.author:hover{border-color:#c4dcc0;box-shadow:var(--shadow)}
+.avatar{
+  width:54px;height:54px;border-radius:16px;flex:0 0 54px;display:grid;place-items:center;
+  font-weight:900;color:#fff;font-size:20px;letter-spacing:0;
+}
+.author .a-body h3{font-size:16.5px;margin-bottom:2px}
+.author .a-body .field{font-size:12.5px;color:var(--green);font-weight:700;margin-bottom:4px}
+.author .a-body .nums{font-size:12px;color:var(--muted);margin-bottom:6px}
+.author .a-body p{font-size:13.5px;color:#4a5849;margin:0 0 8px}
+.author .a-body .act{align-self:flex-start}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;
+}
+.review::before{content:"“";position:absolute;top:2px;right:14px;font-size:44px;color:#e2ecdf;font-family:Georgia,serif;line-height:1}
+.review .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.review .who .avatar{width:34px;height:34px;flex:0 0 34px;border-radius:10px;font-size:14px}
+.review .who b{font-size:14px}
+.review .who span{font-size:11.5px;color:var(--muted);display:block}
+.review p{font-size:13.8px;color:#3d4a3c;margin:0 0 8px}
+.review .stars{color:var(--amber);font-size:13px;letter-spacing:2px}
+
+/* 榜单 */
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.board-col{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 12px}
+.board-col h3{font-size:16px;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.board-col h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.board-col ol{list-style:none;margin:0;padding:0;counter-reset:rank}
+.board-col li{
+  counter-increment:rank;display:flex;gap:10px;align-items:baseline;
+  padding:8px 0;border-bottom:1px dashed #e6ede3;font-size:13.8px;
+}
+.board-col li:last-child{border-bottom:0}
+.board-col li::before{
+  content:counter(rank);font-weight:900;color:var(--green-2);font-size:13px;flex:0 0 18px;
+}
+.board-col li .score{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* 动态时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid #d5e5d0}
+.timeline li{position:relative;padding:0 0 20px 6px}
+.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--green-2);box-shadow:0 0 0 4px #e6f0e3}
+.timeline time{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+.timeline h3{font-size:15.5px;margin:2px 0 2px}
+.timeline p{font-size:13.5px;color:#4a5849;margin:0}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center;
+  font-weight:800;font-size:14px;color:#4a5849;letter-spacing:.5px;
+}
+.partner span{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:0;margin-top:3px}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px;
+}
+.faq summary{cursor:pointer;font-weight:700;font-size:15px;color:#2f4433;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--green-2);font-weight:900}
+.faq details[open] summary::after{content:"–"}
+.faq details p{font-size:14px;color:#4a5849;margin:10px 0 0}
+
+/* 投稿 CTA */
+.cta-band{
+  background:linear-gradient(120deg,#2f5d3a,#3f7a4c 60%,#4e8a58);
+  border-radius:22px;color:#eef6ec;padding:34px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:0 20px 50px rgba(47,93,58,.3);
+}
+.cta-band h2{color:#fff;font-size:clamp(20px,3vw,26px);margin-bottom:6px}
+.cta-band p{margin:0;font-size:14.5px;opacity:.9;max-width:620px}
+
+/* 页脚 */
+footer.site-foot{background:#1e2c22;color:#c8d6c6;padding:44px 0 20px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-grid h4{color:#fff;font-size:14.5px;margin-bottom:12px;letter-spacing:.5px}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:8px;font-size:13.5px}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{font-size:13.5px;line-height:1.8;opacity:.85;max-width:340px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:16px;font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:.8}
+
+/* 浮层/弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,34,24,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:200;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);max-height:84vh;overflow:auto;padding:24px;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);
+}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .close{float:right;border:0;background:#f0f4ee;border-radius:50%;width:32px;height:32px;font-size:16px;color:#3d4a3c}
+.modal label{display:block;font-size:13.5px;font-weight:700;margin:12px 0 5px;color:#3d4a3c}
+.modal input,.modal textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--green-2);box-shadow:0 0 0 4px rgba(63,122,76,.12)}
+.modal .form-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1e2c22;color:#fff;padding:11px 22px;border-radius:999px;font-size:14px;z-index:300;transition:.28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;border:0;font-size:18px;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(47,93,58,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#244a2d}
+
+/* 响应式 */
+@media(max-width:1000px){
+  .focus-grid,.insight-grid{grid-template-columns:1fr}
+  .grid-3,.topic-row,.board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  :root{--sticky-h:96px}
+  .head-row{flex-wrap:wrap;gap:10px}
+  nav.main-nav{
+    order:3;flex-basis:100%;display:none;margin-left:0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding-bottom:8px}
+  nav.main-nav a{display:block;padding:10px 12px}
+  .menu-toggle{display:block;margin-left:auto}
+  .head-tools{order:2}
+  .search-box input{width:140px}
+  .search-box input:focus{width:160px}
+  .hero{padding-top:30px}
+  .stats{grid-template-columns:1fr}
+  .grid-3,.grid-2,.topic-row,.author-grid,.review-grid,.board{grid-template-columns:1fr}
+  .partners{grid-template-columns:1fr 1fr}
+  .insight{padding:22px}
+  .cta-band{padding:24px}
+  .foot-grid{grid-template-columns:1fr}
+  section.block{padding:38px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p>「安绿山四季影像计划·冬藏篇」12 月 6 日上线，首批 12 支高清原创短片开放预约；同期新增杨玉环山野厨房系列第 3 集与创作者投稿通道。</p>
+      <a href="#d dynamics-anchor" onclick="return false;" style="display:none">.</a>
+      <a href="#news">查看企业动态 →</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">
+        <span class="logo">安</span>
+        <span>安绿山<small>ANLUSHAN · 自然影像官网</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#insight">关键词解析</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索山野影像、创作者" aria-label="站内搜索">
+          <button class="sbtn" id="searchBtn" aria-label="搜索">🔍</button>
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn btn-primary btn-sm" data-open="submitModal">投稿</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- S2 品牌首屏：居中大标题 + 宽幅主视觉 -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <span class="kicker">安绿山官方网站 · 山野自然影像品牌</span>
+    <h1>安绿山大操杨玉环 · 山野影像的<span class="accent">原创力量</span></h1>
+    <p class="hero-lead">
+      作为深耕自然影像与在地生活方式的视频品牌，安绿山以「真实、温暖、有力量」为创作底色，持续记录山野四季、风物手艺与普通人的日常。
+      我们为企业与创作者搭建高清原创内容生态，让值得被看见的山野故事被更多人收藏。
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#videos">观看精品内容</a>
+      <a class="btn btn-ghost" href="#topics">了解四季企划</a>
+      <button class="btn btn-amber" data-open="submitModal">成为创作者</button>
+    </div>
+
+    <div class="hero-visual">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 514'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23cfe6d3'/%3E%3Cstop offset='1' stop-color='%23eef5e6'/%3E%3C/linearGradient%3E%3ClinearGradient id='hill1' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23477a52'/%3E%3Cstop offset='1' stop-color='%232f5d3a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='514' fill='url(%23sky)'/%3E%3Ccircle cx='940' cy='120' r='58' fill='%23f2c96b' opacity='.9'/%3E%3Cpath d='M0 300 L180 190 L330 268 L500 160 L690 288 L860 200 L1040 290 L1200 210 L1200 514 L0 514Z' fill='url(%23hill1)' opacity='.85'/%3E%3Cpath d='M0 380 L160 300 L340 372 L520 286 L720 384 L920 302 L1100 388 L1200 330 L1200 514 L0 514Z' fill='%23244530' opacity='.75'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.35' stroke-width='3' fill='none'%3E%3Cpath d='M120 430 Q300 400 470 428'/%3E%3Cpath d='M640 448 Q820 418 1010 446'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Ccircle cx='250' cy='250' r='3'/%3E%3Ccircle cx='420' cy='230' r='2.5'/%3E%3Ccircle cx='760' cy='244' r='3'/%3E%3Ccircle cx='900' cy='222' r='2.5'/%3E%3C/g%3E%3C/svg%3E" alt="安绿山晨雾中的层叠山脊与远山日出主视觉">
+      <div class="caption">
+        <span>主视觉 · 安绿山·冬藏篇 4K 影像</span>
+        <span>拍摄于安绿山北坡 06:12</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="num" data-count="1286">0<small>+</small></div><div class="lbl">累计原创高清短片，覆盖山野四季与在地手艺</div></div>
+      <div class="stat"><div class="num" data-count="96">0<small>万</small></div><div class="lbl">社区创作者与自然影像爱好者持续陪伴</div></div>
+      <div class="stat"><div class="num" data-count="42">0<small>个</small></div><div class="lbl">垂直领域合作企划，企业与创作者共创内容</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 主内容入口：焦点大图 + 视频文字列表 -->
+<section class="block" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>精品视频 · <em>安绿山本周焦点</em></h2>
+        <p>官方精选的高清原创内容，涵盖山野记录、人物访谈与实用攻略。每一条都由品牌内容团队与社区创作者共同打磨。</p>
+      </div>
+      <a class="sec-link" href="#reviews">查看用户口碑 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="cover">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237a5c3e'/%3E%3Cstop offset='1' stop-color='%23c9a97a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23f1)'/%3E%3Cg fill='%23f4efe6' opacity='.9'%3E%3Crect x='120' y='150' width='190' height='190' rx='12'/%3E%3Crect x='340' y='190' width='150' height='150' rx='10'/%3E%3Crect x='520' y='160' width='170' height='180' rx='12'/%3E%3C/g%3E%3Cg stroke='%233d2f22' stroke-width='5' fill='none' opacity='.7'%3E%3Cpath d='M150 200 h130'/%3E%3Cpath d='M150 240 h100'/%3E%3Cpath d='M370 240 h90'/%3E%3Cpath d='M550 220 h110'/%3E%3C/g%3E%3Ccircle cx='660' cy='100' r='42' fill='%23f2c96b'/%3E%3C/svg%3E" alt="杨玉环山野厨房第三集封面：木屋灶台上的三只陶锅与山货食材">
+          <span class="badge">本周焦点</span>
+          <span class="badge dark">4K 高清</span>
+        </div>
+        <div class="body">
+          <h3>杨玉环的山野厨房 第 3 集：霜降后的三锅慢炖</h3>
+          <div class="meta"><span>创作者 杨玉环</span><span>播放 48.6 万</span><span>点赞 3.2 万</span><span>收藏 1.9 万</span></div>
+          <div class="tags"><span class="tag-pill">美食烹饪</span><span class="tag-pill">山野记录</span><span class="tag-pill">在地文化</span></div>
+          <p>霜降之后，安绿山北坡的萝卜与野山菌迎来最佳风味。这一集我们不追求快节奏，用三口陶锅分别处理炖、煨、焖三种火候，把山里的时间感还给食物。片尾附赠一份可下载的配方卡与食材采买攻略。</p>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> 点赞 <span class="cnt">32108</span></button>
+            <button class="act" data-fav><span class="ico">☆</span> 收藏</button>
+            <button class="act" data-share>分享</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="vlist">
+        <article class="vitem">
+          <h4>安绿山大操：一场 17 公里的山脊穿越纪实</h4>
+          <p>从南坡林道到主峰观景台，记录三位向导与一支纪录团队的完整路线。含坡度数据、补水点标注与拍摄机位攻略。</p>
+          <div class="meta"><span>创作者 林川</span><span>播放 32.1 万</span><span>户外活动</span></div>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> <span class="cnt">18620</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h4>主持人访谈：杨玉环聊「为什么把镜头对准山里的普通人」</h4>
+          <p>一场 26 分钟的深度对谈，谈创作动机、内容生态与创作者成长，也谈她如何用一支手持机拍出安绿山的温度。</p>
+          <div class="meta"><span>创作者 品牌编辑部</span><span>播放 21.4 万</span><span>人物访谈</span></div>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> <span class="cnt">12410</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h4>新手拍山野：8 个不依赖昂贵器材的实用技巧</h4>
+          <p>从测光、稳定运镜到自然环境音采集，逐条拆解安绿山实地拍摄流程，附一份可直接下载的拍摄清单。</p>
+          <div class="meta"><span>创作者 程野</span><span>播放 18.9 万</span><span>教程干货</span></div>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> <span class="cnt">9840</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h4>一间山里木工坊的十二年：手作与陪伴</h4>
+          <p>记录安绿山脚下的木作坊主老周，用十二年把废弃木料做成孩子可以坐一辈子的椅子。品牌故事系列第 7 期。</p>
+          <div class="meta"><span>创作者 苏叶</span><span>播放 15.6 万</span><span>手作DIY</span></div>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> <span class="cnt">7620</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h4>治愈影像：雾散之后的三分钟安绿山</h4>
+          <p>无旁白、无配乐，仅保留风声与鸟鸣。适合在夜里戴上耳机，把注意力交还给自然。</p>
+          <div class="meta"><span>创作者 阿禾</span><span>播放 12.3 万</span><span>治愈影像</span></div>
+          <div class="actions">
+            <button class="act" data-like><span class="ico">♡</span> <span class="cnt">6110</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="block" id="topics" style="background:linear-gradient(180deg,#f1f7ef,#fbfaf6);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>专题企划 · <em>四季内容生态</em></h2>
+        <p>品牌年度企划围绕安绿山四季展开，持续运营、官方发布，欢迎企业与社区创作者共同参与报名。</p>
+      </div>
+      <a class="sec-link" href="#news">查看更新日志 →</a>
+    </div>
+    <div class="topic-row">
+      <article class="topic">
+        <span class="status">更新中 · 12 月</span>
+        <h3>四季影像计划 · 冬藏篇</h3>
+        <p>以「藏」为主题，记录霜雪、腌渍、炉火与山居冬日的安静力量。</p>
+        <ul>
+          <li>霜降后的三锅慢炖 · 杨玉环</li>
+          <li>雪线以上的守林人 · 林川</li>
+          <li>冬夜木工坊的温度 · 苏叶</li>
+        </ul>
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23dfe9ea'/%3E%3Cpath d='M0 250 L140 150 L280 230 L430 140 L560 226 L640 180 L640 360 L0 360Z' fill='%23ffffff'/%3E%3Cpath d='M0 300 L160 220 L320 292 L500 214 L640 286 L640 360 L0 360Z' fill='%23b7cfc4'/%3E%3Cg fill='%23ffffff' opacity='.9'%3E%3Ccircle cx='120' cy='90' r='5'/%3E%3Ccircle cx='240' cy='70' r='4'/%3E%3Ccircle cx='410' cy='96' r='5'/%3E%3Ccircle cx='540' cy='66' r='4'/%3E%3C/g%3E%3C/svg%3E" alt="冬藏篇专题封面：覆雪山脊与浅蓝天空"></div>
+      </article>
+      <article class="topic">
+        <span class="status">已完结 · 11 月</span>
+        <h3>秋收手记 · 在地风物调查</h3>
+        <p>走进山脚村落，走访四户农家，用镜头保存稻作、晒秋与酱坊的真实细节。</p>
+        <ul>
+          <li>晒秋场的九个小时 · 阿禾</li>
+          <li>酱坊里的第五代 · 苏叶</li>
+          <li>稻作尾声的田间访谈 · 程野</li>
+        </ul>
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23f6dca8'/%3E%3Ccircle cx='520' cy='90' r='46' fill='%23e8973c'/%3E%3Cpath d='M0 260 Q160 210 320 258 T640 250 L640 360 L0 360Z' fill='%23c9922f'/%3E%3Cg stroke='%237a5c3e' stroke-width='4' opacity='.8'%3E%3Cpath d='M90 300 v-50'/%3E%3Cpath d='M130 310 v-62'/%3E%3Cpath d='M170 302 v-44'/%3E%3C/g%3E%3C/svg%3E" alt="秋收手记专题封面：稻场晒秋的金黄谷物与夕阳"></div>
+      </article>
+      <article class="topic">
+        <span class="status">报名中 · 12 月 20 日截止</span>
+        <h3>新人创作者扶持企划</h3>
+        <p>面向社区新人开放投稿与上传通道，入选作品将获得官方推荐与剪辑指导。</p>
+        <ul>
+          <li>创作者报名与作品上传入口</li>
+          <li>剪辑思路公开课 · 品牌编辑部</li>
+          <li>新人榜月度评选与投票</li>
+        </ul>
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%232f5d3a'/%3E%3Cg fill='%238fc79a' opacity='.85'%3E%3Crect x='80' y='110' width='90' height='150' rx='8'/%3E%3Crect x='200' y='80' width='90' height='180' rx='8'/%3E%3Crect x='320' y='130' width='90' height='130' rx='8'/%3E%3Crect x='440' y='96' width='90' height='164' rx='8'/%3E%3C/g%3E%3Ccircle cx='330' cy='180' r='26' fill='%23f2c96b'/%3E%3Cpath d='M320 166 L352 180 L320 194Z' fill='%232f5d3a'/%3E%3C/svg%3E" alt="新人创作者扶持企划封面：绿色阶梯与播放按钮图形"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5/M15 关键词解析 + 品牌深度 -->
+<section class="block" id="insight">
+  <div class="wrap">
+    <div class="insight">
+      <div class="sec-head" style="margin-bottom:14px">
+        <div>
+          <h2>关键词解析 · <em>安绿山大操杨玉环</em></h2>
+          <p>一个品牌名、一段山野路线、一位常驻创作者，共同构成安绿山的企业叙事与内容底色。</p>
+        </div>
+      </div>
+      <div class="insight-grid">
+        <div>
+          <h3>一、安绿山：一座山的名字，也是品牌的原点</h3>
+          <p>安绿山并不是虚构的名字，它指向一片真实可抵达的山地。清晨六点，北坡的雾会在海拔八百米处停住，等第一缕阳光把林梢照成浅金色。安绿山品牌从这条山脊开始，把「自然、真实、可持续」写进企业基因。我们的内容团队长期驻扎在山脚，用高清设备记录四季轮转，也用最朴素的方式走进村落、木工坊和厨房。对用户而言，安绿山不只是一个视频频道，更是一份可被反复观看的山野档案；对合作企业而言，它是一个值得信赖的内容平台，能让品牌故事以更自然的方式被讲述。</p>
+          <h3>二、大操：一条山脊路线的公共记忆</h3>
+          <p>「大操」在本地老人口中，指的是安绿山主脊那段长达十七公里的开阔路线。过去它是村民上山采药的必经之路，如今成为户外爱好者与自然影像创作者共同使用的公共空间。安绿山官方每年会组织两次路线维护与影像记录，把坡度、补水点、信号盲区与拍摄机位做成可下载的攻略。我们不鼓励冒险式打卡，而是强调专业准备与团队协作：出发前报备、携带应急物资、遵守山林防火规定。这种对规则的尊重，是品牌能够持续运营的基础，也是社区能够长期保持活力的原因。</p>
+          <h3>三、杨玉环：用山野厨房讲述在地生活方式</h3>
+          <p>杨玉环是安绿山合作时间最长的常驻创作者之一。她的镜头里没有宏大叙事，只有灶台、陶锅、刚挖出的山货和家人围坐的晚饭。三年前，她带着一台手持机来到山脚，第一条视频只有四百多次播放；今天，她的山野厨房系列已成为平台精品内容之一。安绿山为她提供剪辑支持、素材归档与版权保护，她则把最真实的山野味道带回社区。我们相信，创作者与平台之间的关系不是流量交换，而是共同成长：平台提供专业能力与正版保障，创作者贡献真实与温度，用户获得值得信赖的观看体验。</p>
+          <h3>四、三者叠加：一个垂直领域的内容生态样本</h3>
+          <p>当安绿山、大操路线与杨玉环出现在同一个关键词里，它指向的其实是一种内容方法论：以真实地理为锚点，以人物故事为线索，以持续更新为节奏。品牌在这一过程中承担三重角色——内容的组织者、规则的维护者、社区的陪伴者。我们会继续投入高清拍摄设备与后期能力，开放投稿与上传通道，举办年度影像比赛与投票活动，也会把用户的反馈写进下一季企划。对行业而言，这不是一次短期营销，而是一套可以复用的垂直领域运营样本；对用户而言，这是一份可以一直看下去的山野长片。</p>
+        </div>
+        <aside>
+          <figure class="figure">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 450'%3E%3Crect width='600' height='450' fill='%23eaf2e4'/%3E%3Cpath d='M0 330 L120 230 L240 300 L380 200 L500 292 L600 240 L600 450 L0 450Z' fill='%233f7a4c'/%3E%3Cpath d='M0 380 L140 310 L280 366 L440 300 L600 372 L600 450 L0 450Z' fill='%23244530'/%3E%3Cg stroke='%23ffffff' stroke-width='4' stroke-dasharray='10 8' fill='none' opacity='.85'%3E%3Cpath d='M60 400 Q180 330 320 372 T560 340'/%3E%3C/g%3E%3Ccircle cx='330' cy='368' r='7' fill='%23f2c96b'/%3E%3C/svg%3E" alt="安绿山大操十七公里山脊路线示意图与等高线">
+            <figcaption>大操路线公开攻略：坡度、补水点与拍摄机位示意</figcaption>
+          </figure>
+          <div class="mini-stats">
+            <div class="mini-stat"><b>17 km</b><span>大操主脊完整路线长度</span></div>
+            <div class="mini-stat"><b>06:12</b><span>北坡最佳拍摄时刻</span></div>
+            <div class="mini-stat"><b>1286+</b><span>原创高清短片累计</span></div>
+            <div class="mini-stat"><b>42 个</b><span>垂直领域合作企划</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵：双列简介 -->
+<section class="block" id="authors" style="background:linear-gradient(180deg,#fbfaf6,#eef5eb);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>创作者矩阵 · <em>安绿山常驻与签约作者</em></h2>
+        <p>他们来自不同领域，共同构成安绿山内容生态的真实肌理。点击查看作者档案与代表作品。</p>
+      </div>
+      <a class="sec-link" href="#submit-anchor" data-open="submitModal">申请入驻 →</a>
+    </div>
+    <div class="author-grid">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#e0a53c,#a8641d)">杨</div>
+        <div class="a-body">
+          <h3>杨玉环</h3>
+          <div class="field">山野厨房 · 在地风物</div>
+          <div class="nums">作品 86 · 粉丝 32.4 万</div>
+          <p>常驻安绿山北坡，专注山野食材与家庭料理记录。擅长用最小团队完成一镜到底的烹饪叙事，镜头克制、节奏舒缓，坚持所有食材来源可追溯。近两年持续更新山野厨房系列，并参与品牌四季企划的美食单元。</p>
+          <button class="act" data-author="杨玉环">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#3f7a4c,#244530)">林</div>
+        <div class="a-body">
+          <h3>林川</h3>
+          <div class="field">户外路线 · 山野纪实</div>
+          <div class="nums">作品 64 · 粉丝 21.8 万</div>
+          <p>前户外向导，现为安绿山签约纪录片作者。熟悉大操路线的每一处转折，擅长在复杂天气中完成稳定拍摄。他坚持公开路线数据与安全提示，认为专业准备比勇气更重要，作品多用于户外活动科普与路线攻略。</p>
+          <button class="act" data-author="林川">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#7a5c3e,#c9a97a)">苏</div>
+        <div class="a-body">
+          <h3>苏叶</h3>
+          <div class="field">手作DIY · 人物访谈</div>
+          <div class="nums">作品 51 · 粉丝 18.6 万</div>
+          <p>长期记录山脚木工坊与手艺人，拍摄风格温和、细节充足。她擅长在访谈中让对方放松，把技艺背后的耐心与取舍讲清楚。除手作内容外，也负责品牌故事系列的人物单元策划与采访提纲撰写。</p>
+          <button class="act" data-author="苏叶">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#4e8a58,#8fc79a)">程</div>
+        <div class="a-body">
+          <h3>程野</h3>
+          <div class="field">教程干货 · 拍摄技巧</div>
+          <div class="nums">作品 73 · 粉丝 25.2 万</div>
+          <p>影像技术型创作者，擅长把复杂拍摄流程拆成可执行的步骤。他的教程强调「不依赖昂贵器材」，从测光、收音到剪辑代理流程都有清晰讲解，是安绿山新人扶持企划的常驻讲师，也参与官方攻略的整理。</p>
+          <button class="act" data-author="程野">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#5f6f61,#9db3a0)">阿</div>
+        <div class="a-body">
+          <h3>阿禾</h3>
+          <div class="field">治愈影像 · 自然声音</div>
+          <div class="nums">作品 39 · 粉丝 14.3 万</div>
+          <p>专注自然环境声与长镜头记录，作品常以无旁白形式呈现。她相信安静的影像同样有力量，擅长在雾、雨、雪等天气中捕捉细微变化。其治愈影像系列被社区用户称为「夜晚的安绿山」，适合陪伴式观看。</p>
+          <button class="act" data-author="阿禾">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(150deg,#2f5d3a,#a8641d)">编</div>
+        <div class="a-body">
+          <h3>品牌编辑部</h3>
+          <div class="field">官方发布 · 行业观察</div>
+          <div class="nums">作品 218 · 粉丝 41.7 万</div>
+          <p>安绿山官方内容团队账号，负责企业动态、专题企划与深度访谈的发布。团队由策划、编导、后期与版权运营组成，持续维护内容标准与正版授权流程，也负责社区投稿的初筛与创作者成长陪伴计划。</p>
+          <button class="act" data-author="品牌编辑部">查看作者档案</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 用户评价：双列短评 -->
+<section class="block" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>用户口碑 · <em>来自社区的真实评价</em></h2>
+        <p>不同观看维度、不同长度的评价，构成安绿山持续运营的反馈循环。用户至上，是我们最看重的原则。</p>
+      </div>
+      <a class="sec-link" href="#faq">常见问题 →</a>
+    </div>
+    <div class="review-grid">
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#3f7a4c">山</span><div><b>山风与茶</b><span>观看 2 年 · 户外爱好者</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>最打动我的是大操路线的公开攻略。坡度、补水点、信号盲区写得非常细，出发前照着准备，整段行程心里很有底。这种把安全放在前面的品牌，值得信赖。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#e0a53c">小</span><div><b>小满的厨房</b><span>观看 1 年半 · 美食爱好者</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>山野厨房第三集的火候讲得太清楚了，我照着做了一次慢炖萝卜，家里人都说好吃。片尾的配方卡也很实用，希望以后能出可下载的完整版。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#7a5c3e">木</span><div><b>木工小周</b><span>观看 3 年 · 手作创作者</span></div></div>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+        <p>手作系列的访谈很真诚，没有刻意煽情。唯一的小建议是部分片子的字幕字号偏小，手机上看着有点吃力，希望后期能优化一下可读性。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#4e8a58">阿</span><div><b>阿岚</b><span>观看 8 个月 · 影像学生</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>程野的教程真的救了我。以前总觉得拍山景必须上大机器，看完才知道稳定运镜和收音才是关键。我已经用清单里的方法拍完第一支短片，也投稿了新人企划。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#5f6f61">夜</span><div><b>夜行电车</b><span>观看 1 年 · 通勤族</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>治愈影像系列是我每天通勤路上的固定节目。没有旁白，只有风声和鸟叫，反而更能让人静下来。希望官方能保持这种节奏，不要被流量带偏。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#a8641d">企</span><div><b>青禾文旅</b><span>合作企业 · 内容采购</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>我们与安绿山合作了两季目的地短片，从脚本到成片的流程非常专业，版权文件也齐全。作为企业方，我们更看重可预期的品质与合规，这两点他们做得很好。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#3f7a4c">慢</span><div><b>慢半拍</b><span>观看 6 个月 · 新用户</span></div></div>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+        <p>内容整体很有质感，但首页视频有点多，第一次来不太知道从哪看起。如果能加一个更清晰的新人入口会更好，好内容值得被更多人看到。</p>
+      </article>
+      <article class="review">
+        <div class="who"><span class="avatar" style="background:#e0a53c">风</span><div><b>风里有信</b><span>观看 2 年半 · 社区活跃用户</span></div></div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>从最早的几百播放看到现在的专题企划，能明显感觉到这个社区在成长。评论区讨论很友善，创作者也会认真回复，这种陪伴感很难得，希望一直做下去。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- M14 数据榜单 -->
+<section class="block" style="background:linear-gradient(180deg,#eef5eb,#fbfaf6);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>安绿山数据榜单 · <em>本周热度与口碑</em></h2>
+        <p>基于播放、收藏、完播与社区互动综合计算，每日更新，仅作内容发现参考。</p>
+      </div>
+    </div>
+    <div class="board">
+      <div class="board-col">
+        <h3><span class="dot"></span>热度榜 · 本周</h3>
+        <ol>
+          <li><span>杨玉环的山野厨房 第 3 集</span><span class="score">98.6</span></li>
+          <li><span>安绿山大操 17 公里穿越</span><span class="score">95.2</span></li>
+          <li><span>访谈：把镜头对准普通人</span><span class="score">92.4</span></li>
+          <li><span>新手拍山野的 8 个技巧</span><span class="score">89.1</span></li>
+          <li><span>雾散之后的三分钟</span><span class="score">86.7</span></li>
+        </ol>
+      </div>
+      <div class="board-col">
+        <h3><span class="dot" style="background:#3f7a4c"></span>新人榜 · 12 月</h3>
+        <ol>
+          <li><span>山雨来信 · 雨天收音</span><span class="score">94.0</span></li>
+          <li><span>小院晒秋 · 阿桃</span><span class="score">91.3</span></li>
+          <li><span>山径夜行 · 陈九</span><span class="score">88.5</span></li>
+          <li><span>一口陶锅 · 林小满</span><span class="score">85.2</span></li>
+          <li><span>木屑与光 · 周可</span><span class="score">82.9</span></li>
+        </ol>
+      </div>
+      <div class="board-col">
+        <h3><span class="dot" style="background:#7a5c3e"></span>口碑榜 · 月度</h3>
+        <ol>
+          <li><span>一间山里木工坊的十二年</span><span class="score">9.6</span></li>
+          <li><span>霜降后的三锅慢炖</span><span class="score">9.5</span></li>
+          <li><span>大操路线公开攻略</span><span class="score">9.3</span></li>
+          <li><span>无旁白治愈影像合集</span><span class="score">9.1</span></li>
+          <li><span>冬藏篇预告片</span><span class="score">8.9</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 辅助区：企业动态 + 合作品牌 + FAQ + 投稿 -->
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="grid-2" style="align-items:start">
+      <div>
+        <div class="sec-head" style="margin-bottom:14px">
+          <div><h2>企业动态 · <em>官方发布</em></h2></div>
+        </div>
+        <ul class="timeline">
+          <li>
+            <time>2026.11.28</time>
+            <h3>四季影像计划·冬藏篇定档 12 月 6 日</h3>
+            <p>首批 12 支高清原创短片将在官网与社区同步上线，含美食、户外、手作三个单元，支持预约提醒。</p>
+          </li>
+          <li>
+            <time>2026.11.20</time>
+            <h3>新人创作者扶持企划开启报名</h3>
+            <p>开放投稿与上传通道，入选作者可获得剪辑指导、素材归档与官方推荐位，报名截止 12 月 20 日。</p>
+          </li>
+          <li>
+            <time>2026.11.12</time>
+            <h3>大操路线安全攻略 2.0 发布</h3>
+            <p>新增冬季补给点、信号盲区与应急联络流程，用户可在攻略页免费下载出行清单。</p>
+          </li>
+          <li>
+            <time>2026.10.30</time>
+            <h3>版权与正版授权流程完成升级</h3>
+            <p>平台与全部签约创作者完成新一轮授权确认，企业合作方可在线查询授权范围与使用条款。</p>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:14px">
+          <div><h2>合作品牌 · <em>伙伴与共创</em></h2></div>
+        </div>
+        <div class="partners">
+          <div class="partner">远山茶事<span>在地风物合作</span></div>
+          <div class="partner">北坡木作<span>手作内容共创</span></div>
+          <div class="partner">雾野装备<span>户外安全支持</span></div>
+          <div class="partner">青禾文旅<span>目的地影像</span></div>
+          <div class="partner">山泉食品<span>食材溯源合作</span></div>
+          <div class="partner">慢行书店<span>文化访谈联合</span></div>
+          <div class="partner">拾光影像<span>设备与技术</span></div>
+          <div class="partner">禾下课堂<span>创作课程共建</span></div>
+        </div>
+        <div style="margin-top:24px" id="faq">
+          <div class="sec-head" style="margin-bottom:14px">
+            <div><h2>帮助中心 · <em>常见问题</em></h2></div>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>如何参与安绿山的投稿与上传？</summary>
+              <p>点击页头或首屏的「投稿」按钮，填写作品标题、简介与素材信息即可提交。我们会在 5 个工作日内完成初筛，通过后由编辑部联系你确认授权与上线排期。所有作品需为原创，严禁搬运与二次剪辑他人素材。</p>
+            </details>
+            <details>
+              <summary>大操路线适合新手单独前往吗？</summary>
+              <p>不建议。大操主脊全长约 17 公里，部分路段坡度较大且存在信号盲区。请结伴出行、提前报备，并携带应急物资。官网攻略页提供完整出行清单，建议出发前逐项核对。</p>
+            </details>
+            <details>
+              <summary>平台内容可以用于企业宣传吗？</summary>
+              <p>可以，但需先取得正版授权。安绿山为企业合作方提供明确的授权范围与使用条款，支持在线查询与申请。未经授权的商业使用，包括截取片段与二次传播，均不在授权范围内。</p>
+            </details>
+            <details>
+              <summary>视频画质与下载选项有哪些？</summary>
+              <p>官网内容以高清与 4K 为主，部分历史作品提供 1080P 版本。下载功能仅对已登录用户与授权合作方开放，下载文件包含版权水印与授权说明。</p>
+            </details>
+            <details>
+              <summary>如何加入新人创作者扶持企划？</summary>
+              <p>在投稿入口选择「新人企划」分类，提交 1 至 3 支代表作即可。入选作者将进入为期三个月的成长陪伴计划，包含剪辑公开课、选题会与月度新人榜评选。</p>
+            </details>
+            <details>
+              <summary>评论与社区互动有哪些规范？</summary>
+              <p>我们提倡友善、具体的讨论，禁止人身攻击、广告刷屏与不实信息。违规内容将被折叠或删除，多次违规的账号会被限制互动权限。用户至上，也意味着共同维护良好的社区氛围。</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="block" id="submit-anchor" style="padding-top:10px">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你镜头里的安绿山，交给社区看见</h2>
+        <p>无论是一支三分钟的山野短片，还是一段厨房里的慢炖记录，安绿山都欢迎你上传投稿。原创、正版、高清，是我们共同的底线，也是这个内容生态能持续生长的理由。</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-amber" data-open="submitModal">立即投稿</button>
+        <button class="btn btn-ghost" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" data-open="contactModal">联系我们</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand" style="color:#fff;margin-bottom:10px">
+          <span class="logo">安</span>
+          <span style="color:#fff">安绿山<small style="color:#9db3a0">ANLUSHAN · 自然影像</small></span>
+        </div>
+        <p>安绿山大操杨玉环官方网站。我们深耕山野自然影像与在地生活方式，为创作者与企业搭建高品质内容生态，坚持原创、正版、高清与持续运营。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#insight">关键词解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#submit-anchor" data-open="submitModal">投稿与上传</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li>商务合作：brand@anlushan.example</li>
+          <li>内容投稿：creator@anlushan.example</li>
+          <li>版权事务：rights@anlushan.example</li>
+          <li>工作时间：周一至周五 09:30–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 安绿山文化传媒有限公司 · 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 00000000 号 · 增值电信业务经营许可（示例）</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿 / 上传作品</h3>
+    <p style="font-size:13.5px;color:#5f6f61">请填写作品基本信息，编辑部将在 5 个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="sName">创作者昵称</label>
+      <input id="sName" required placeholder="例如：杨玉环">
+      <label for="sTitle">作品标题</label>
+      <input id="sTitle" required placeholder="例如：霜降后的三锅慢炖">
+      <label for="sDesc">作品简介</label>
+      <textarea id="sDesc" placeholder="简述拍摄地点、内容方向与素材规格"></textarea>
+      <div class="form-foot">
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 联系弹窗 -->
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="contactTitle">联系我们</h3>
+    <p style="font-size:14px;color:#3d4a3c">商务合作与内容采购请联系 brand@anlushan.example；版权与授权事务请联系 rights@anlushan.example。我们重视每一条来自社区与企业方的反馈。</p>
+    <div class="form-foot">
+      <button class="btn btn-primary" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">创作者档案</h3>
+    <p id="authorBody" style="font-size:14px;color:#3d4a3c"></p>
+    <div class="form-foot">
+      <button class="btn btn-ghost" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享这条内容</h3>
+    <p style="font-size:13.5px;color:#5f6f61">选择分享方式，或复制链接发送给朋友。</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+      <button class="btn btn-ghost" data-share-way="微信">微信</button>
+      <button class="btn btn-ghost" data-share-way="微博">微博</button>
+      <button class="btn btn-ghost" data-share-way="QQ">QQ</button>
+      <button class="btn btn-primary" data-copy>复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 760){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var searchMap = [
+    {k:'厨房', v:'山野厨房系列、霜降后的三锅慢炖'},
+    {k:'美食', v:'在地风物、食材溯源与烹饪记录'},
+    {k:'大操', v:'大操主脊路线攻略与穿越纪实'},
+    {k:'户外', v:'户外路线、安全提示与装备支持'},
+    {k:'杨玉环', v:'山野厨房作者档案与访谈'},
+    {k:'教程', v:'新手拍山野的 8 个实用技巧'},
+    {k:'治愈', v:'无旁白自然声音与长镜头影像'},
+    {k:'手作', v:'山脚木工坊与手艺人物访谈'},
+    {k:'专题', v:'四季影像计划与新人扶持企划'},
+    {k:'投稿', v:'投稿入口、新人企划与上传流程'}
+  ];
+  function doSearch(){
+    if(!searchHint) return;
+    var q = (searchInput ? searchInput.value : '').trim();
+    if(!q){
+      searchHint.innerHTML = '试试搜索：<b>山野厨房</b>、<b>大操路线</b>、<b>教程</b>、<b>创作者</b>';
+      searchHint.classList.add('show');
+      return;
+    }
+    var hits = searchMap.filter(function(item){ return q.indexOf(item.k) > -1 || item.k.indexOf(q) > -1; });
+    if(hits.length){
+      searchHint.innerHTML = '已为你找到 <b>' + hits.length + '</b> 个相关方向：<br>' +
+        hits.map(function(h){ return '· ' + h.v; }).join('<br>');
+    }else{
+      searchHint.innerHTML = '暂未匹配到「<b>' + q.replace(/[<>&]/g,'') + '</b>」，可尝试：山野厨房 / 大操 / 教程 / 手作 / 投稿。';
+    }
+    searchHint.classList.add('show');
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+    searchInput.addEventListener('focus', doSearch);
+    searchInput.addEventListener('input', function(){ if(searchInput.value.length > 0) doSearch(); });
+  }
+  document.addEventListener('click', function(e){
+    if(searchHint && !e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+
+  /* ---------- 点赞 +1 / 收藏切换 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var cntEl = likeBtn.querySelector('.cnt');
+      var ico = likeBtn.querySelector('.ico');
+      var on = likeBtn.classList.toggle('on');
+      if(cntEl){
+        var n = parseInt(cntEl.textContent.replace(/[^\d]/g,''),10) || 0;
+        n = on ? n + 1 : Math.max(0, n - 1);
+        cntEl.textContent = n;
+      }
+      if(ico) ico.textContent = on ? '♥' : '♡';
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('on');
+      var fico = favBtn.querySelector('.ico');
+      if(fico) fico.textContent = fav ? '★' : '☆';
+      favBtn.innerHTML = (fav ? '★ 已收藏' : '☆ 收藏');
+      showToast(fav ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var text = '安绿山官方网站 · 安绿山大操杨玉环 · 山野自然影像';
+    function done(){ showToast('已复制内容链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){
+        legacyCopy(text); done();
+      });
+    }else{
+      legacyCopy(text); done();
+    }
+  }
+  function legacyCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }catch(err){}
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-copy]')){ copyLink(); }
+  });
+
+  /* ---------- 弹窗通用 ---------- */
+  var lastTrigger = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    lastTrigger = document.activeElement;
+    m.classList.add('show');
+    var firstInput = m.querySelector('input, textarea, button');
+    if(firstInput) setTimeout(function(){ firstInput.focus(); }, 60);
+  }
+  function closeModal(m){
+    if(!m) return;
+    m.classList.remove('show');
+    if(lastTrigger && lastTrigger.focus) lastTrigger.focus();
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute('data-open'));
+      return;
+    }
+    var closer = e.target.closest('[data-close]');
+    if(closer){
+      closeModal(closer.closest('.modal-mask'));
+      return;
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      closeModal(e.target);
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ closeModal(m); });
+    }
+  });
+
+  /* ---------- 分享 ---------- */
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-share]')){
+      openModal('shareModal');
+      return;
+    }
+    var way = e.target.closest('[data-share-way]');
+    if(way){
+      showToast('已生成' + way.getAttribute('data-share-way') + '分享卡片');
+      closeModal(document.getElementById('shareModal'));
+    }
+  });
+
+  /* ---------- 作者档案 ---------- */
+  var authorInfo = {
+    '杨玉环': '常驻安绿山北坡，专注山野食材与家庭料理记录，作品 86 支，粉丝 32.4 万。代表系列为「山野厨房」，坚持食材可追溯与克制的镜头语言。',
+    '林川': '前户外向导，安绿山签约纪录片作者，作品 64 支，粉丝 21.8 万。负责大操路线攻略与户外安全科普，强调专业准备与团队协作。',
+    '苏叶': '手作与人物访谈创作者，作品 51 支，粉丝 18.6 万。长期记录山脚木工坊与手艺人，擅长让受访者在镜头前放松。',
+    '程野': '影像技术型创作者，作品 73 支，粉丝 25.2 万。专注拍摄教程与剪辑流程，是新人扶持企划的常驻讲师。',
+    '阿禾': '治愈影像创作者，作品 39 支，粉丝 14.3 万。以自然环境声与长镜头记录见长，作品常以无旁白形式呈现。',
+    '品牌编辑部': '安绿山官方内容团队账号，作品 218 支，粉丝 41.7 万。负责企业动态、专题企划与深度访谈的官方发布。'
+  };
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-author]');
+    if(btn){
+      var name = btn.getAttribute('data-author');
+      var body = document.getElementById('authorBody');
+      var title = document.getElementById('authorTitle');
+      if(title) title.textContent = name + ' · 创作者档案';
+      if(body) body.textContent = authorInfo[name] || '该创作者的详细档案正在整理中，请稍后查看。';
+      openModal('authorModal');
+    }
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('sName').value.trim();
+      if(!name){ showToast('请填写创作者昵称'); return; }
+      showToast('投稿已提交，编辑部将在 5 个工作日内回复');
+      submitForm.reset();
+      closeModal(document.getElementById('submitModal'));
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 数字滚动 ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'),10) || 0;
+      var suffix = el.querySelector('small');
+      var suffixHTML = suffix ? suffix.outerHTML : '';
+      var start = null;
+      var dur = 1200;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min(1, (ts - start) / dur);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var val = Math.round(target * eased);
+        el.innerHTML = val + suffixHTML;
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var statObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(); statObs.disconnect(); } });
+    }, {threshold:0.3});
+    var statsEl = document.querySelector('.stats');
+    if(statsEl) statObs.observe(statsEl);
+  }else{
+    runCount();
+  }
+
+})();
+</script>
+</body>
+                                 </html>
